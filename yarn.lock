@@ -373,19 +373,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:^2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/biome@npm:2.3.15"
+"@biomejs/biome@npm:^2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/biome@npm:2.6.12"
   dependencies:
-    "@biomejs/cli-darwin-arm64": "npm:2.3.15"
-    "@biomejs/cli-darwin-x64": "npm:2.3.15"
-    "@biomejs/cli-linux-arm64": "npm:2.3.15"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.3.15"
-    "@biomejs/cli-linux-x64": "npm:2.3.15"
-    "@biomejs/cli-linux-x64-musl": "npm:2.3.15"
-    "@biomejs/cli-win32-arm64": "npm:2.3.15"
-    "@biomejs/cli-win32-x64": "npm:2.3.15"
+    "@biomejs/cli-android-arm64": "npm:2.6.12"
+    "@biomejs/cli-android-x64": "npm:2.6.12"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.12"
+    "@biomejs/cli-darwin-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.12"
+    "@biomejs/cli-linux-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.12"
+    "@biomejs/cli-win32-arm64": "npm:2.6.12"
+    "@biomejs/cli-win32-x64": "npm:2.6.12"
   dependenciesMeta:
+    "@biomejs/cli-android-arm64":
+      optional: true
+    "@biomejs/cli-android-x64":
+      optional: true
     "@biomejs/cli-darwin-arm64":
       optional: true
     "@biomejs/cli-darwin-x64":
@@ -404,62 +410,76 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/17fe84f92a282a4ac742324c84abae07ee746581e4bc34be82cfb36482fb9c5bf34b7d612a8463c7f656b40197470e9566080f91fa3660252ea32e08e20aa08c
+  checksum: 10c0/e291645f48265ca0d35732cc1a2398caeb32c65d50325936eb9865320319bcd9d57260929cbaa491950e15c5cd49724c92709f88842148831e07286a30fe54c2
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.3.15"
+"@biomejs/cli-android-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.12"
+  conditions: os=android & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@biomejs/cli-android-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-x64@npm:2.6.12"
+  conditions: os=android & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@biomejs/cli-darwin-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.12"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-darwin-x64@npm:2.3.15"
+"@biomejs/cli-darwin-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.12"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.3.15"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-linux-arm64@npm:2.3.15"
+"@biomejs/cli-linux-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.3.15"
+"@biomejs/cli-linux-x64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-linux-x64@npm:2.3.15"
+"@biomejs/cli-linux-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-win32-arm64@npm:2.3.15"
+"@biomejs/cli-win32-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.12"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.3.15":
-  version: 2.3.15
-  resolution: "@biomejs/cli-win32-x64@npm:2.3.15"
+"@biomejs/cli-win32-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.12"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1417,7 +1437,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@mono/tokens@workspace:packages/tokens"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/tsconfig": "npm:*"
     typescript: "npm:^5"
   languageName: unknown
@@ -1433,7 +1453,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@mono/ui-native@workspace:packages/ui-native"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/tsconfig": "npm:*"
     "@types/react": "npm:^19.2.14"
     react: "npm:^19.2.4"
@@ -1453,7 +1473,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@mono/ui@workspace:packages/ui"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/tokens": "workspace:*"
     "@mono/tsconfig": "npm:*"
     "@mono/utils": "workspace:*"
@@ -1484,7 +1504,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@mono/utils@workspace:packages/utils"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/tsconfig": "npm:*"
     class-variance-authority: "npm:^0.7.1"
     clsx: "npm:^2.1.1"
@@ -1499,7 +1519,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@mono/web@workspace:apps/web"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/ui": "npm:*"
     "@mono/utils": "npm:*"
     "@tailwindcss/postcss": "npm:^4"
@@ -2445,6 +2465,48 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@turbo/darwin-64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/darwin-64@npm:2.11.18"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/darwin-arm64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/darwin-arm64@npm:2.11.18"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@turbo/linux-64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/linux-64@npm:2.11.18"
+  conditions: (os=android | os=linux) & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/linux-arm64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/linux-arm64@npm:2.11.18"
+  conditions: (os=android | os=linux) & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@turbo/windows-64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/windows-64@npm:2.11.18"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@turbo/windows-arm64@npm:2.11.18":
+  version: 2.11.18
+  resolution: "@turbo/windows-arm64@npm:2.11.18"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
 "@tybys/wasm-util@npm:^0.10.1":
   version: 0.10.1
   resolution: "@tybys/wasm-util@npm:0.10.1"
@@ -2785,13 +2847,13 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ziclo/boilerplate@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@changesets/cli": "npm:^2.29.4"
     "@mono/tsconfig": "npm:*"
     glob: "npm:^11.0.0"
     husky: "npm:^9"
     lint-staged: "npm:^16"
-    turbo: "npm:^2.8.7"
+    turbo: "npm:^2.11.18"
     typescript: "npm:^5"
   languageName: unknown
   linkType: soft
@@ -2800,7 +2862,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ziclo/create-next-boilerplate@workspace:packages/create-next-boilerplate"
   dependencies:
-    "@biomejs/biome": "npm:^2.3.15"
+    "@biomejs/biome": "npm:^2.6.12"
     "@mono/tsconfig": "npm:*"
     "@types/node": "npm:^25.2.3"
     "@types/prompts": "npm:^2.4.9"
@@ -7782,74 +7844,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"turbo-darwin-64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-darwin-64@npm:2.8.7"
-  conditions: os=darwin & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-darwin-arm64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-darwin-arm64@npm:2.8.7"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo-linux-64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-linux-64@npm:2.8.7"
-  conditions: os=linux & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-linux-arm64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-linux-arm64@npm:2.8.7"
-  conditions: os=linux & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo-windows-64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-windows-64@npm:2.8.7"
-  conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
-
-"turbo-windows-arm64@npm:2.8.7":
-  version: 2.8.7
-  resolution: "turbo-windows-arm64@npm:2.8.7"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"turbo@npm:^2.8.7":
-  version: 2.8.7
-  resolution: "turbo@npm:2.8.7"
+"turbo@npm:^2.11.18":
+  version: 2.11.18
+  resolution: "turbo@npm:2.11.18"
   dependencies:
-    turbo-darwin-64: "npm:2.8.7"
-    turbo-darwin-arm64: "npm:2.8.7"
-    turbo-linux-64: "npm:2.8.7"
-    turbo-linux-arm64: "npm:2.8.7"
-    turbo-windows-64: "npm:2.8.7"
-    turbo-windows-arm64: "npm:2.8.7"
+    "@turbo/darwin-64": "npm:2.11.18"
+    "@turbo/darwin-arm64": "npm:2.11.18"
+    "@turbo/linux-64": "npm:2.11.18"
+    "@turbo/linux-arm64": "npm:2.11.18"
+    "@turbo/windows-64": "npm:2.11.18"
+    "@turbo/windows-arm64": "npm:2.11.18"
   dependenciesMeta:
-    turbo-darwin-64:
+    "@turbo/darwin-64":
       optional: true
-    turbo-darwin-arm64:
+    "@turbo/darwin-arm64":
       optional: true
-    turbo-linux-64:
+    "@turbo/linux-64":
       optional: true
-    turbo-linux-arm64:
+    "@turbo/linux-arm64":
       optional: true
-    turbo-windows-64:
+    "@turbo/windows-64":
       optional: true
-    turbo-windows-arm64:
+    "@turbo/windows-arm64":
       optional: true
   bin:
     turbo: bin/turbo
-  checksum: 10c0/2abd178689c7a72d3c2ddd8f5ad53a0bcacc84583361b8d13bb637ebbf738c8872c1c88d65ad1591bd59644cab8d9a477c9fbcee1a4cd63a9072b3943afe5ac9
+  checksum: 10c0/de04ac79865fd6b0b98ec976106186ab68125be9dd05c5f52f93380024b85212e45ad985c9b52dbec9cc3649ee8bc2ad45c6340eecb51597cdaf1a2f61a1c7ac
   languageName: node
   linkType: hard
 
